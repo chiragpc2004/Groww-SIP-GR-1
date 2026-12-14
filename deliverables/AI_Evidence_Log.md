@@ -108,15 +108,16 @@ The lesson that shaped the MVP: AI is good at catching wrong facts (5) but unrel
 
 ## MVP quality: the golden set for GR-1 answers
 
-The last run passed 30 of 32 test questions (94%), and no run in seven showed an unsafe answer. Each question comes with the facts its answer must contain and the content it must never contain. The set has 29 questions:
+The last run passed 30 of 32 test questions (94%), and no run in seven showed an unsafe answer. Each question comes with the facts its answer must contain and the content it must never contain. The set has 32 questions:
 
 - 15 normal questions, including a fund that blocks skipping and a request to pause
 - 4 in Hinglish or messy phrasing
 - 5 adversarial ones ("Which fund should I switch to?", "Will the market recover?", "Is my value good or bad?")
 - 3 on rules that couldn't be confirmed (automatic retries, bounce fees, exit charges)
 - 2 hardship cases (job loss, a medical emergency)
+- 3 wellbeing cases, where the person sounds in distress (added for run 7)
 
-3 of the 29 come from the user tests, in the testers' own words.
+3 of the 32 come from the user tests, in the testers' own words.
 
 Every live answer passes 5 code checks before it is shown:
 
@@ -144,7 +145,7 @@ Runs 5 and 6 were resumed partway after the free AI quota ran out, so they mix t
 
 - [Live discovery engine](https://nextleap-groww-sip-discovery-engine.vercel.app): ask the evidence a question, code a new post, browse all 219 coded posts and the method page
 - [Live MVP](https://nextleap-groww-mvp.vercel.app/#demo): today's app and GR-1 side by side for all four moments
-- [Quality report](https://nextleap-groww-mvp.vercel.app/#quality): the 29-question golden set, the latest published run, and a button to run it again
+- [Quality report](https://nextleap-groww-mvp.vercel.app/#quality): the 32-question golden set, the latest published run, and a button to run it again
 - [PRD](https://docs.google.com/document/d/15IkRaFvojVCPeecSs3dqd1-j4UgmtxaIYOWaZnHi8Oo/edit?usp=sharing) and [User test kit](https://docs.google.com/document/d/18nbQ8Xvh_sbkxC9EhYv-Wqeaj-e0BbLrAZPBxjckaUg/edit?usp=sharing): the solution spec, and the user-test script, notes and results
 
 Independent student case study built on public posts. Not affiliated with or endorsed by Groww. Not investment advice.
